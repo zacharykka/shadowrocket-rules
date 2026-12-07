@@ -23,7 +23,7 @@ REMOVE_FROM_TUN_EXCLUDED = {"192.168.0.0/16", "10.0.0.0/8", "100.64.0.0/10"}
 
 EXTRA_PROXY_GROUPS = [
     f"HomeWG-Node = select,policy-regex-filter={WG_NODE_KEYWORD}",
-    "🏠 Home = select,HomeWG-Node,🌐 全球直连,select=0",
+    "🏠 Home = select,HomeWG-Node,TAILSCALE,🌐 全球直连,select=0",
 ]
 
 EXTRA_TOP_RULES = [
