@@ -14,7 +14,8 @@ https://raw.githubusercontent.com/zacharykka/shadowrocket-rules/main/shadowrocke
 1. 从 `[General]` 的 `skip-proxy` 移除 `192.168.0.0/16`、`10.0.0.0/8`，从 `tun-excluded-routes` 移除 `192.168.0.0/16`、`10.0.0.0/8`、`100.64.0.0/10`；
 2. `♻️ ALL` 自动测速分组排除 `HomeWG` 节点；
 3. `[Proxy Group]` 新增 `HomeWG-Node` 与 `🏠 Home`（可在 `HomeWG-Node` 与 `🌐 全球直连` 间一键切换）；
-4. `[Rule]` 顶部注入 `192.168.3.0/24`、`10.66.66.0/24` 走 `🏠 Home`。
+4. `[Rule]` 顶部注入 `192.168.3.0/24`、`10.66.66.0/24` 走 `🏠 Home`；
+5. 自动拉取 `MetaCubeX/meta-rules-dat`（`geosite:category-ai-!cn` + `geosite:apple-intelligence`）生成 `rule/AI.list`，替换原仓库仅 8 行的 `js/ai.list`。
 
 ## 同步方式
 
