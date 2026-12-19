@@ -74,7 +74,7 @@ RE_RULESET_LINE = re.compile(
     r"^(?:(DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD),[^,\s]+|(IP-CIDR|IP-CIDR6),[^,\s]+,no-resolve)$"
 )
 RE_DOMAINSET_LINE = re.compile(r"^\.?[a-zA-Z0-9._-]+$")
-BUILTIN_POLICIES = {"DIRECT", "REJECT", "PROXY"}
+BUILTIN_POLICIES = {"DIRECT", "REJECT", "PROXY", "TAILSCALE"}
 
 
 def fetch_url(url: str) -> str:
