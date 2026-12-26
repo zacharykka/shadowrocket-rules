@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: Reddit.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:reddit.list)
-# Total entries: 12
+# Total entries: 13
 
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.app.link
@@ -14,3 +14,4 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
+DOMAIN-SUFFIX,reddituploads.com
