@@ -75,6 +75,10 @@ RE_RULESET_LINE = re.compile(
 )
 RE_DOMAINSET_LINE = re.compile(r"^\.?[a-zA-Z0-9._-]+$")
 BUILTIN_POLICIES = {"DIRECT", "REJECT", "PROXY", "TAILSCALE"}
+# Exclude RFC 2544 Fake-IP pool from LAN direct rules so stale/unmapped Fake-IPs never blackhole to DIRECT
+EXCLUDED_ENTRIES: dict[str, set[str]] = {
+    "LAN.list": {"IP-CIDR,198.18.0.0/15,no-resolve"},
+}
 
 
 def fetch_url(url: str) -> str:
@@ -131,13 +135,14 @@ def build_all_rules() -> None:
     for filename, fmt, sources in RULE_SPECS:
         entries: list[str] = []
         seen_entries: set[str] = set()
+        excluded = EXCLUDED_ENTRIES.get(filename, set())
         for kind, name in sources:
             for raw in downloaded[(kind, name)].splitlines():
                 line = raw.strip()
                 if not line or line.startswith("#"):
                     continue
                 converted = convert_entry(kind, line, fmt)
-                if converted and converted not in seen_entries:
+                if converted and converted not in excluded and converted not in seen_entries:
                     seen_entries.add(converted)
                     entries.append(converted)
 
@@ -185,6 +190,10 @@ def validate_config() -> None:
         bad = [l for l in lines if not pat.match(l)]
         if bad:
             errors.append(f"Malformed lines in {filename} ({len(bad)}): {bad[:3]}")
+        excluded = EXCLUDED_ENTRIES.get(filename, set())
+        forbidden = [l for l in lines if l in excluded]
+        if forbidden:
+            errors.append(f"Forbidden entries in {filename}: {forbidden}")
 
     groups: set[str] = set()
     section: str | None = None
