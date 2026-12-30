@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: Advertising.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:category-ads-all.list)
-# Total entries: 916
+# Total entries: 917
 
 DOMAIN-SUFFIX,1rx.io
 DOMAIN-SUFFIX,2mdn-cn.net
@@ -859,6 +859,7 @@ DOMAIN,metrika.kontur.ru
 DOMAIN,new-adv.ozon.ru
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
