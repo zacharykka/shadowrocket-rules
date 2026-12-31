@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: ForeignMedia.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:twitch.list, geosite:tiktok.list, geosite:hbo.list, geosite:primevideo.list, geosite:bahamut.list)
-# Total entries: 169
+# Total entries: 174
 
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,jtvnw.net
@@ -37,6 +37,10 @@ DOMAIN,dgeft87wbj63p.cloudfront.net
 DOMAIN,dqrpb9wgowsf5.cloudfront.net
 DOMAIN,ds0h3roq6wcgc.cloudfront.net
 DOMAIN,dykkng5hnh52u.cloudfront.net
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,muscdn.com
@@ -142,6 +146,7 @@ DOMAIN-SUFFIX,homeboxoffice.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,maxgo.com
 DOMAIN-SUFFIX,redbyhbo.com
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,amazonprimevideo.cn
 DOMAIN-SUFFIX,amazonprimevideo.com.cn

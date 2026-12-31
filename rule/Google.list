@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: Google.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:google.list)
-# Total entries: 983
+# Total entries: 984
 
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
@@ -254,6 +254,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as

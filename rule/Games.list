@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: Games.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:category-games-!cn.list, geosite:steam.list, geosite:playstation.list, geosite:epicgames.list, geosite:nintendo.list, geosite:blizzard.list, geosite:ubisoft.list)
-# Total entries: 904
+# Total entries: 905
 
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,2k.com
@@ -632,6 +632,7 @@ DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starcraft2.com
 DOMAIN-SUFFIX,starfox.com
 DOMAIN-SUFFIX,stargazer-games.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starwarsbattlefront.com
 DOMAIN-SUFFIX,starwarsbattlefront2.com
 DOMAIN-SUFFIX,starwarsfallenorder.com
