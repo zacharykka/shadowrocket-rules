@@ -1,6 +1,6 @@
 # Auto-generated Shadowrocket RULESET: Advertising.list
 # Sources: MetaCubeX/meta-rules-dat (geosite:category-ads-all.list)
-# Total entries: 904
+# Total entries: 905
 
 DOMAIN-SUFFIX,1rx.io
 DOMAIN-SUFFIX,2mdn-cn.net
@@ -124,6 +124,7 @@ DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com
